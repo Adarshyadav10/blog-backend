@@ -1,0 +1,10 @@
+# .gitignore (backend)
+node_modules/
+.env
+logs/
+*.log
+npm-debug.log*
+
+.DS_Store
+.vscode/
+
